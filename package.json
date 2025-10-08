@@ -1,11 +1,10 @@
 {
-  "name": "@convex-dev/r2",
+  "name": "tonkinai-convex-r2",
   "description": "A R2 component for Convex.",
-  "repository": "github:get-convex/r2",
-  "homepage": "https://github.com/get-convex/r2#readme",
+  "repository": "github:tonkinai/convex-r2",
+  "homepage": "https://github.com/tonkinai/convex-r2#readme",
   "bugs": {
-    "email": "support@convex.dev",
-    "url": "https://github.com/get-convex/r2/issues"
+    "url": "https://github.com/tonkinai/convex-r2/issues"
   },
   "version": "0.7.3",
   "license": "Apache-2.0",
